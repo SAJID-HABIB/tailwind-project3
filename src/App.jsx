@@ -8,7 +8,7 @@ function App() {
 
   return (
     <>
-      {/* <h1 cl>hello sajid</h1> */}
+
     </>
   )
 }

@@ -8,7 +8,8 @@ function App() {
 
   return (
     <>
-      <h3>hello sajid</h3>
+    <button class="bg-amber-600">hy sajid</button>
+      
     </>
   )
 }
